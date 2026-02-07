@@ -1,0 +1,19 @@
+openai>=1.0.0
+chromadb>=0.4.0
+numpy>=1.24.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+tiktoken>=0.5.0
+requests>=2.31.0
+
+# Optional: For local embeddings (if USE_LOCAL_EMBEDDINGS=true)
+# sentence-transformers>=2.2.0
+
+# Optional: For additional LLM providers
+# groq>=0.4.0
+# google-generativeai>=0.3.0
+# huggingface-hub>=0.19.0
+
+# Optional: For benchmarks
+# datasets>=2.14.0
+

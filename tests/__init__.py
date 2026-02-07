@@ -1,0 +1,2 @@
+"""Tests for RAG MA."""
+

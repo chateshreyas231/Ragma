@@ -1,0 +1,141 @@
+{
+  "timestamp": "20251205_032901",
+  "models": {
+    "llama3.1:8b": {
+      "config": {
+        "type": "ollama",
+        "model": "llama3.1:8b",
+        "embedding": "local",
+        "embedding_model": "all-MiniLM-L6-v2",
+        "cost_per_1k": 0.0
+      },
+      "fever": {
+        "total_queries": 50,
+        "exact_match_rate": 0.0,
+        "accuracy": 0.28,
+        "avg_f1": 0.0,
+        "avg_groundedness": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_latency_ms": 4866.217451095581,
+        "p95_latency_ms": 8054.0571212768555
+      },
+      "hotpotqa": {
+        "total_questions": 10,
+        "correct_answers": 6,
+        "exact_matches": 0,
+        "f1_scores": [
+          1.0,
+          0.017543859649122806,
+          1.0,
+          1.0,
+          0.04285714285714286,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "retrieval_recall": [],
+        "latency": [
+          47.459774017333984,
+          14.93273115158081,
+          15.240218877792358,
+          10.16706895828247,
+          15.20154595375061,
+          8.7314932346344,
+          11.943037986755371,
+          16.914077043533325,
+          13.49911379814148,
+          10.352699279785156
+        ],
+        "errors": [],
+        "total_queries": 10,
+        "exact_match_rate": 0.3,
+        "accuracy": 0.9,
+        "avg_f1": 0.6060401002506266,
+        "avg_groundedness": 0.34060197871146974,
+        "hallucination_rate": 1.0,
+        "avg_latency_ms": 16444.176030158997,
+        "p95_latency_ms": 47459.774017333984
+      }
+    }
+  },
+  "summary": {
+    "fever": {
+      "accuracy": {
+        "best": {
+          "model": "llama3.1:8b",
+          "value": 0.28
+        },
+        "worst": {
+          "model": "llama3.1:8b",
+          "value": 0.28
+        },
+        "average": 0.28,
+        "count": 1
+      },
+      "avg_f1": {
+        "best": {
+          "model": "llama3.1:8b",
+          "value": 0.0
+        },
+        "worst": {
+          "model": "llama3.1:8b",
+          "value": 0.0
+        },
+        "average": 0.0,
+        "count": 1
+      },
+      "avg_latency_ms": {
+        "best": {
+          "model": "llama3.1:8b",
+          "value": 4866.217451095581
+        },
+        "worst": {
+          "model": "llama3.1:8b",
+          "value": 4866.217451095581
+        },
+        "average": 4866.217451095581,
+        "count": 1
+      }
+    },
+    "hotpotqa": {
+      "accuracy": {
+        "best": {
+          "model": "llama3.1:8b",
+          "value": 0.9
+        },
+        "worst": {
+          "model": "llama3.1:8b",
+          "value": 0.9
+        },
+        "average": 0.9,
+        "count": 1
+      },
+      "avg_f1": {
+        "best": {
+          "model": "llama3.1:8b",
+          "value": 0.6060401002506266
+        },
+        "worst": {
+          "model": "llama3.1:8b",
+          "value": 0.6060401002506266
+        },
+        "average": 0.6060401002506266,
+        "count": 1
+      },
+      "avg_latency_ms": {
+        "best": {
+          "model": "llama3.1:8b",
+          "value": 16444.176030158997
+        },
+        "worst": {
+          "model": "llama3.1:8b",
+          "value": 16444.176030158997
+        },
+        "average": 16444.176030158997,
+        "count": 1
+      }
+    }
+  }
+}

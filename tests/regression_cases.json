@@ -1,0 +1,26 @@
+[
+  {
+    "name": "basic_qa",
+    "document": "Python is a programming language. It's used for web development, data science, and automation.",
+    "query": "What is Python?",
+    "expected_keywords": [
+      "programming",
+      "language"
+    ],
+    "min_answer_length": 20
+  },
+  {
+    "name": "multi_chunk_retrieval",
+    "document": "Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. Machine learning is part of AI. ",
+    "query": "What is machine learning?",
+    "min_sources": 1,
+    "expected_keywords": ["machine", "learning"]
+  },
+  {
+    "name": "empty_kb_handling",
+    "document": null,
+    "query": "What is AI?",
+    "expected_behavior": "no_information",
+    "expected_sources": 0
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "timestamp": "20251205_035129",
+  "models": {
+    "mistral": {
+      "config": {
+        "type": "ollama",
+        "model": "mistral",
+        "embedding": "local",
+        "embedding_model": "all-MiniLM-L6-v2",
+        "cost_per_1k": 0.0
+      },
+      "fever": {
+        "total_queries": 0,
+        "exact_match_rate": 0.0,
+        "accuracy": 0.0,
+        "avg_f1": 0.0,
+        "avg_groundedness": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_latency_ms": 0.0,
+        "p95_latency_ms": 0
+      },
+      "hotpotqa": {
+        "total_questions": 0,
+        "correct_answers": 0,
+        "exact_matches": 0,
+        "f1_scores": [],
+        "retrieval_recall": [],
+        "latency": [],
+        "errors": [
+          "Error processing question 1: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+          "Error processing question 2: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+          "Error processing question 3: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+          "Error processing question 4: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+          "Error processing question 5: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+          "Error processing question 6: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+          "Error processing question 7: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+          "Error processing question 8: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+          "Error processing question 9: 404 Client Error: Not Found for url: http://localhost:11434/api/generate",
+          "Error processing question 10: 404 Client Error: Not Found for url: http://localhost:11434/api/generate"
+        ],
+        "total_queries": 0,
+        "exact_match_rate": 0.0,
+        "accuracy": 0.0,
+        "avg_f1": 0.0,
+        "avg_groundedness": 0.0,
+        "hallucination_rate": 0.0,
+        "avg_latency_ms": 0.0,
+        "p95_latency_ms": 0
+      }
+    }
+  },
+  "summary": {
+    "fever": {
+      "accuracy": {
+        "best": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "worst": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "average": 0.0,
+        "count": 1
+      },
+      "avg_f1": {
+        "best": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "worst": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "average": 0.0,
+        "count": 1
+      },
+      "avg_latency_ms": {
+        "best": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "worst": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "average": 0.0,
+        "count": 1
+      }
+    },
+    "hotpotqa": {
+      "accuracy": {
+        "best": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "worst": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "average": 0.0,
+        "count": 1
+      },
+      "avg_f1": {
+        "best": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "worst": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "average": 0.0,
+        "count": 1
+      },
+      "avg_latency_ms": {
+        "best": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "worst": {
+          "model": "mistral",
+          "value": 0.0
+        },
+        "average": 0.0,
+        "count": 1
+      }
+    }
+  }
+}

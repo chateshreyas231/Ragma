@@ -1,0 +1,8 @@
+# Webapp dependencies
+streamlit>=1.28.0
+plotly>=5.17.0
+pandas>=2.0.0
+
+# Optional: For better Mermaid diagram rendering (recommended)
+# Install with: pip install streamlit-mermaid
+# streamlit-mermaid>=0.0.4
